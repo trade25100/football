@@ -4,7 +4,7 @@
 
 **One API. Every Club. Every Kit.**
 
-![Status](https://img.shields.io/badge/status-data%20collection%20pending-yellow)
+![Status](https://img.shields.io/badge/status-initial%20catalogue-yellow)
 ![Hosting](https://img.shields.io/badge/hosting-GitHub%20Pages-blue)
 ![Format](https://img.shields.io/badge/data-JSON-green)
 
@@ -12,7 +12,7 @@
 [Overview](#overview) · [Coverage](#coverage) · [Endpoints](#endpoints) · [Installation](#installation) · [Data model](#data-model) · [Sources and rights](#sources-and-rights) · [Contributing](#contributing) · [Roadmap](#roadmap) · [License](#license)
 
 ## Overview
-An independent project aiming to centralize official European football equipment for the 2026–2027 season. This release is a static website and JSON catalogue, not a deployed REST backend. No verified club, brand or product records have been collected in this release. The five league names are target coverage, not confirmation of season membership.
+An independent project aiming to centralize official European football equipment for the 2026–2027 season. This release is a static website and JSON catalogue, not a deployed REST backend. This release indexes 43 kit records from 15 clubs using Football Kit Archive and an official PSG announcement. Archive entries are secondary sources, not independently official-verified. The five leagues are represented, but coverage is incomplete.
 
 Implemented: bilingual English/French interface, responsive layout, light/dark theme, client-side search, filters by league, country, season, brand and equipment type, latest-added sorting, pagination, static JSON resources and OpenAPI description. Filters become useful as verified records are added.
 
@@ -40,10 +40,7 @@ All paths are relative to the repository's published Pages URL.
 
 The leading slash above denotes the project root, not the domain root. Use the repository prefix on GitHub Pages. No dynamic ID routes, query filters or server pagination are implemented. Proposed future REST routes include `/api/v1/clubs/{id}`, `/api/v1/clubs/{id}/kits`, `/api/v1/kits/{id}` and `/api/v1/kits?season=2026-2027&type=home&brand=adidas`.
 
-Actual initial response from `kits.json`:
-```json
-[]
-```
+The actual kit collection contains 43 entries. Each has a source_url. Most photos are accessible via external source links, not embedded. One PSG remote image is attempted, with a source-link fallback; remote availability is untested.
 
 ## Installation
 Extract the archive, open a terminal in its root and run:
@@ -102,7 +99,7 @@ README.md
 ```
 
 ## Sources and rights
-Collect from official club shops, manufacturer announcements and official league websites. Record the source URL and verification date. Confirm season, product variant, currency and availability. Do not infer missing data. Respect website terms, robots policies and rate limits. Public availability of an image does not grant redistribution rights. Obtain appropriate permission before hosting or embedding product images and club logos. The project logo is a generic shirt symbol; no official club imagery is bundled.
+Collect from official club shops, manufacturer announcements and official league websites. Record the source URL and verification date. Confirm season, product variant, currency and availability. Do not infer missing data. Respect website terms, robots policies and rate limits. Public availability of an image does not grant redistribution rights. Obtain appropriate permission before hosting or embedding product images and club logos. The project logo is generic. No third-party photos are bundled; one remote PSG image is referenced, with no established reuse license. Remove it if permission is required.
 
 ## Contributing
 Open an issue or pull request with primary-source evidence. Validate JSON syntax, unique IDs and references; verify the interface locally. Do not submit guessed prices, sizes, images or release dates.
