@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "adidas",
+    "name": "adidas",
+    "source_url": "https://www.footballkitarchive.com/fr/adidas-maillots-2026-27-b28/"
+  },
+  {
+    "id": "nike",
+    "name": "Nike",
+    "source_url": "https://www.footballkitarchive.com/nike-kits-2026-27-b726/"
+  }
+]
